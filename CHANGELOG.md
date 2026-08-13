@@ -5,3 +5,4 @@
 - 2026-08-08: fix royalty calculation
 - 2026-08-10: fix royalty calculation
 - 2026-08-10: configure hardhat network
+- 2026-08-13: tweak gas limits in config
