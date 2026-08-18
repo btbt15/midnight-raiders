@@ -7,3 +7,4 @@
 - 2026-08-10: configure hardhat network
 - 2026-08-13: tweak gas limits in config
 - 2026-08-13: add CI workflow
+- 2026-08-18: update license headers
