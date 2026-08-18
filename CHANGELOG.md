@@ -9,3 +9,4 @@
 - 2026-08-13: add CI workflow
 - 2026-08-18: update license headers
 - 2026-08-18: reduce contract size
+- 2026-08-18: bump dependency versions
